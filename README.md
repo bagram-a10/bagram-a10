@@ -20,5 +20,5 @@ Helping Clients to achieve their goal - Web3 | Python | Reactjs | DevOps :
 
 Crypto manager : https://www.cryptolly.app
 
-📫 How to reach me: [X](https://x.com/patrikodevelop)
+📫 How to reach me: [X](https://x.com/bagram_a10)
 
