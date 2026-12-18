@@ -14,7 +14,7 @@ Helping Clients to achieve their goal - Web3 | Python | Reactjs | DevOps :
 - Smart contract developement using Solidity.
 - I can code on EVM, Solana
 
-📝 I write stuff at : [Readytostart](https://github.com/nenidevelop/readytostart)
+📝 I write stuff at : [Readytostart](https://github.com/bagram-a10/readytostart)
 
 ⚡ Here some projects that I develop : 
 
